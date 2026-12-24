@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/verf1CT/verf1CT/main/assets/banner.svg" alt="Mikhail Meshkoy — verf1CT · From idea to production, solo, full-stack, fast" width="100%">
+<img src="https://raw.githubusercontent.com/verf1CT/verf1CT/main/assets/banner.svg" alt="verf1CT · From idea to production, solo, full-stack, fast" width="100%">
 
 <br><br>
 
